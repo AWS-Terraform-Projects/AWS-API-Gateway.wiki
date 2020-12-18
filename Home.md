@@ -194,13 +194,13 @@ This completes the `Terraform Cloud` configuration. The GitHub Actions CI/CD Pip
  terraform plan
  ```
 
- To apply the changes and provision the AWS resources, run the below command
+ To apply the changes and provision the API Gateway in AWS, run the below command
 
  ```bash
  terraform apply
  ```
 
- To clean-up and delete the provisioned AWS resources, run the below command
+ To clean-up and delete the API Gateway in AWS, run the below command
 
  ```bash
  terraform destroy
